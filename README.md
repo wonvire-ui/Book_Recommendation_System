@@ -72,6 +72,4 @@ src/
 └── utils/           # 工具函数
 ```
 
-## License
 
-MIT
