@@ -34,7 +34,7 @@ npm install
 # 2. 启动开发服务器
 npm run dev
 
-# 3. 浏览器打开 http://localhost:5173/
+# 3. 浏览器打开 http://localhost:5173/ 已终端分配的实际端口为主
 ```
 
 ### 构建生产版本
